@@ -1,6 +1,6 @@
 -- [[ DEOBFUSCATED BY @Casual ]] --
--- Script: ANDRIA
--- Original GUI Names: ANDRIA (main panel), ANDRIA (HUD overlay)
+-- Script: Illusion Dev v5.4
+-- Original GUI Names: IllusionDev_v5 (main panel), IllusionHUD_v5 (HUD overlay)
 
 -- ============================================================
 -- // [1] GLOBAL SERVICES WITH ERROR HANDLING // --
@@ -23,8 +23,8 @@ local LocalPlayer = Players.LocalPlayer
 
 -- Destroy any pre-existing copies to avoid duplicates
 pcall(function()
-    if CoreGui:FindFirstChild("ANDRIA")  then CoreGui.IllusionDev_v5:Destroy()  end
-    if CoreGui:FindFirstChild("IllusionHUD_v5")  then CoreGui.ANDRIA:Destroy()  end
+    if CoreGui:FindFirstChild("IllusionDev_v5")  then CoreGui.IllusionDev_v5:Destroy()  end
+    if CoreGui:FindFirstChild("IllusionHUD_v5")  then CoreGui.IllusionHUD_v5:Destroy()  end
 end)
 
 -- Suppress default CoreGui elements (matches original SetCoreGuiEnabled call)
@@ -70,7 +70,7 @@ end)
 -- ---- HUD (top-center FPS/Ping overlay) ---- --
 
 local HudGui = Instance.new("ScreenGui")
-HudGui.Name           = "ANDRIA"
+HudGui.Name           = "IllusionHUD_v5"
 HudGui.ResetOnSpawn   = false
 HudGui.Parent         = CoreGui
 
@@ -95,10 +95,10 @@ local HudStrokeGradient = Instance.new("UIGradient")
 HudStrokeGradient.Rotation = 0
 HudStrokeGradient.Parent   = HudStroke
 
--- Title label ("ANDRIA")
+-- Title label ("ILLUSION DEV")
 local HudTitle = Instance.new("TextLabel")
 HudTitle.Name                 = "TitleLabel"
-HudTitle.Text                 = "ANDRIA"
+HudTitle.Text                 = "ILLUSION DEV"
 HudTitle.TextColor3           = Color3.new(1, 0.866667, 0)
 HudTitle.Font                 = Enum.Font.GothamBlack
 HudTitle.TextSize             = 10
@@ -201,10 +201,10 @@ GrabBoxStroke.Parent    = GrabBox
 local GrabBoxGradient = Instance.new("UIGradient")
 GrabBoxGradient.Parent = GrabBoxStroke
 
--- ---- Main Panel (ANDRIA) ---- --
+-- ---- Main Panel (IllusionDev_v5) ---- --
 
 local MainGui = Instance.new("ScreenGui")
-MainGui.Name           = "ANDRIA"
+MainGui.Name           = "IllusionDev_v5"
 MainGui.ResetOnSpawn   = false
 MainGui.Parent         = CoreGui
 
@@ -263,7 +263,7 @@ HeaderFrame.Parent                = MainFrame
 -- Header title label
 local HeaderLabel = Instance.new("TextLabel")
 HeaderLabel.Name                  = "HeaderLabel"
-HeaderLabel.Text                  = "ANDRIA"
+HeaderLabel.Text                  = "Illusion Dev v5.4"
 HeaderLabel.TextColor3            = Color3.new(1, 0.866667, 0)
 HeaderLabel.Font                  = Enum.Font.GothamBlack
 HeaderLabel.TextSize              = 13
@@ -824,7 +824,4 @@ MainGui.Destroying:Connect(function()
     HudGui:Destroy()
 end)
 
-print("ANDRIA Loaded!")   HudGui:Destroy()
-end)
-
-print("ANDRIA Loaded!")ion Dev v5.4 Loaded!")ed!")ion Dev v5.4 Loaded!")
+print("Illusion Dev v5.4 Loaded!")
